@@ -77,9 +77,15 @@ Hai lớp tạo ra lực Kéo của ELSA (model chấm phát âm và hội tho�
 
 ## §4 Dự đoán (6–12 tháng tới)
 
-- **Dự đoán:** …
-- **Dựa trên lớp nào ở §3:** …
-- **Lập luận (trỏ về nước đi ở §1 hoặc lực ở §2):** …
+- **Dự đoán:** Từ nay tới khoảng 12/2027, ELSA sẽ dồn sức vào **khách tổ chức** (trung tâm luyện thi, trường, doanh nghiệp) hơn là người học tự trả tiền. Cụ thể là ELSA sẽ công bố thêm hợp tác B2B, ở Việt Nam hoặc thị trường mới, và bán gói cho tổ chức với điểm nhấn là **chấm theo chuẩn IELTS/CEFR cùng bảng theo dõi học viên cho giáo viên hoặc HR**. Còn app cho người học tự trả tiền sẽ tiếp tục đổi định vị từ "sửa phát âm" sang "trợ lý giao tiếp", và cạnh tranh bằng game và cá nhân hoá thay vì độ chính xác khi chấm.
+- **Dựa trên lớp nào ở §3:** đầu tư thêm vào hai lớp bền là **kênh B2B** và **chuẩn IELTS/CEFR có IDP**, vì lớp tạo lực Kéo cho người học tự trả tiền (model chấm phát âm) đang bị model nền làm thay.
+- **Lập luận:**
+  - Hướng B2B đã có từ trước: Series B 01/2021 lấy tiền làm B2B, API 01/2022 bán model cho tổ chức khác (§1).
+  - Mảng người học tự trả tiền đang bị ép từ hai phía. Phía ngoài, Google Translate đã ra luyện phát âm miễn phí (4/2026, §3). Phía trong, lực Nỗi lo về tự trừ tiền gói năm làm người học tự trả tiền dễ bỏ đi (§2).
+  - Nước đi 02/2025 (định vị lại thành trợ lý giao tiếp, §1) cho thấy ELSA đã bắt đầu tránh so thẳng độ chính xác chấm phát âm với model nền.
+- **Cách kiểm sau 6–12 tháng:**
+  - Dự đoán **đúng** nếu có thông cáo hợp tác B2B mới, hoặc trang B2B và gói cho tổ chức được làm mới và đẩy mạnh.
+  - Dự đoán **sai** nếu các nước đi tiếp theo của ELSA vẫn chủ yếu là tính năng cho người học tự trả tiền (game, avatar, giảm giá gói năm) và không có hợp tác B2B mới nào được công bố.
 
 ## §5 AI log
 
@@ -90,3 +96,4 @@ Hai lớp tạo ra lực Kéo của ELSA (model chấm phát âm và hội tho�
 | §1: tìm nguồn trên web, đề xuất 7 mốc, viết bảng 5 mốc (bối cảnh, vì sao lớn) | AI (Claude Code, có tìm web) | ⏳ Huy mở lại từng link, kiểm ngày và nội dung từng mốc |
 | §2: chọn nhóm người dùng, viết JTBD, bốn lực, lực mạnh nhất, kèm review thật (G2, Capterra, Trustpilot) | AI viết theo yêu cầu của Huy | ⏳ Huy kiểm lại các trích dẫn review; bổ sung review 1–2 sao tiếng Việt và trải nghiệm dùng thử |
 | §3: tìm bằng chứng (ELSA Efficacy, Azure Pronunciation Assessment, Google Translate 4/2026, arXiv GPT-4o), bóc 8 lớp, gắn nhãn, viết kết luận "vừa" và câu "sai nếu" | AI viết theo yêu cầu của Huy | ⏳ Huy mở lại các link; tự hỏi lại câu "model ngày mai" cho từng lớp và quyết định có giữ nhãn không; soát chéo nhãn với bạn cùng bàn |
+| §4: kiểm xem ELSA đã có chấm IELTS chưa (để không đoán điều đã xảy ra), viết dự đoán dồn sức vào B2B kèm cách kiểm đúng/sai | AI viết theo yêu cầu của Huy | ⏳ Huy kiểm xem tính năng IELTS Speaking Test trong app có thật đang chạy không; tự quyết có đồng ý với dự đoán không |
