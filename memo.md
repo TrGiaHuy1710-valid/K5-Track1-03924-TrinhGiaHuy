@@ -40,32 +40,40 @@
 
 ### Bậc 1 · Bóc lớp
 
-| Lớp | Có? | Bằng chứng (link / ảnh / điều thấy khi dùng thử) |
-|---|---|---|
-| Model nền | … | … |
-| Giao diện và prompt | … | … |
-| Quy trình | … | … |
-| Tích hợp vào việc hằng ngày | … | … |
-| Dữ liệu riêng của khách | … | … |
-| Cách đánh giá chất lượng | … | … |
-| Kênh và lòng tin | … | … |
-| Phụ thuộc model | … | … |
+ELSA có **hai lõi AI khác nhau**: model chấm phát âm do ELSA tự xây, và phần hội thoại chạy trên LLM đi thuê. Hai lõi này phải tách ra mới đánh giá đúng được.
 
-**Nối với §2:** lớp giúp làm JTBD tốt hơn là …; lớp tạo lực giữ mạnh nhất là …
+| Lớp | Có? | Bằng chứng |
+|---|---|---|
+| Model nền | **Có, nửa tự làm, nửa đi thuê.** Model chấm phát âm do ELSA tự xây, huấn luyện trên giọng bản xứ và không bản xứ. Phần hội thoại (ELSA AI) nối với nhiều LLM, không công khai là của hãng nào | Trang Efficacy của ELSA: recognizer được huấn luyện trên dữ liệu giọng bản xứ và không bản xứ; ELSA nối với nhiều LLM nhưng giữ lớp kiểm soát riêng về sư phạm, văn phong, an toàn ([ELSA Efficacy](https://elsaspeak.com/en/efficacy)). ELSA không dùng API nhận giọng có sẵn của các trợ lý ảo lớn ([Dell](https://www.dell.com/nl-be/perspectives/ai-app-helps-non-native-english-speakers-ace-pronunciation/)). LLM cụ thể là gì: không tìm được nguồn |
+| Giao diện và prompt | **Có.** Hội thoại nhập vai theo tình huống, chấm 4 mặt sau mỗi lượt, lộ trình cá nhân hoá, game và avatar (bản 2026) | [FAQ ELSA AI](https://elsaspeak.com/en/faqs/elsa-ai-feature) · [FAQ cập nhật 2026](https://elsaspeak.com/en/faqs/your-elsa-speak-experience-is-getting-better) |
+| Quy trình | **Có, ở mảng B2B.** Trung tâm đưa ELSA vào giáo trình; giáo viên theo dõi kết quả của học viên. Với người học tự trả tiền thì chỉ có lộ trình học một người | IMAP đưa ELSA vào chương trình học ([ELSA × IMAP](https://vn.elsaspeak.com/en/elsa-partners-with-imap-to-educate-millions-in-vietnam/)). Giáo viên theo dõi học viên: chỉ thấy qua mô tả gián tiếp, chưa xem được sản phẩm *(giả định)* |
+| Tích hợp vào việc hằng ngày | **Yếu.** ELSA là app riêng, không nằm trong lịch, email hay công cụ học hằng ngày. Có API để bên khác nhúng vào nền tảng của họ | [Trang API](https://elsaspeak.com/en/elsa-api) · đối tác edtech ở Brazil, Ấn Độ, Nhật nhúng API ([Voicebot.ai](https://voicebot.ai/2022/01/31/elsa-releases-api-for-english-tutor-voice-ai/)). Không nằm trong công cụ hằng ngày: *(giả định, Huy kiểm khi dùng thử)* |
+| Dữ liệu riêng của khách | **Có, hai loại.** (1) Lịch sử ghi âm và tiến độ của từng người học, dùng để cá nhân hoá. (2) Kho giọng nói accent không bản xứ ELSA tích luỹ từ người dùng | ELSA AI nhớ kết quả cũ để chỉnh bài ([TechCrunch 2023](https://techcrunch.com/2023/09/12/elsa-series-c)). Quy mô kho giọng: ELSA không công bố, chỉ tự nhận 90 triệu lượt tải ([Malay Mail](https://www.malaymail.com/news/money/mediaoutreach/2026/01/08/90-million-downloads-counting-elsa-speaks-ai-helps-hk-professionals-increase-market-value-and-unlock-global-opportunities/441170)) |
+| Cách đánh giá chất lượng | **Có, nhưng phần lớn do ELSA tự đánh giá.** Thang điểm theo CEFR; hợp tác với IDP, đơn vị đồng sở hữu kỳ thi IELTS. Nghiên cứu độc lập chỉ có vài nghiên cứu nhỏ ở trường học | [ELSA Efficacy](https://elsaspeak.com/en/efficacy) ("internal studies") · [ELSA × IDP](https://vn.elsaspeak.com/announcing-idp-co-owner-of-ielts-partnership-2) · ví dụ nghiên cứu độc lập: [CALL-EJ](https://callej.org/index.php/journal/article/download/519/439/2179). Không tìm thấy nghiên cứu bình duyệt nào kiểm định model của ELSA |
+| Kênh và lòng tin | **Có.** Kênh B2B qua trung tâm, trường học và doanh nghiệp; IDP và quỹ AI của Google đứng tên. **Điểm trừ:** nhiều phàn nàn về tự gia hạn gói năm | B2B: [TechCrunch 2021](https://techcrunch.com/2021/01/31/english-learning-app-elsa-lands-15-million-series-b-for-international-growth-and-its-b2b-platform/), [Twinkl VN](https://vn.elsaspeak.com/twinkl-vietnam-partnered-with-elsa-speak). Điểm trừ: [Trustpilot 2.5/5](https://uk.trustpilot.com/review/elsaspeak.com) |
+| Phụ thuộc model | **Thấp ở phần chấm phát âm** (tự xây). **Dễ đổi ở phần hội thoại**, vì đã nối nhiều LLM. Nhưng chính vì dễ đổi nên phần hội thoại không phải lợi thế riêng của ELSA | [ELSA Efficacy](https://elsaspeak.com/en/efficacy) |
+
+**Nối với §2:** lớp giúp làm JTBD tốt nhất là **model chấm phát âm**: nó tạo ra lực Kéo ("biết chính xác sai âm nào"). Lớp tạo lực giữ mạnh nhất là **kênh B2B**: khi trung tâm hay trường đưa ELSA vào giáo trình, người học dùng vì lớp yêu cầu chứ không tự chọn *(giả định)*. Lớp **Kênh và lòng tin** cũng gánh lực Nỗi lo ở §2: chuyện tự trừ tiền gói năm làm lòng tin giảm.
 
 ### Bậc 2 và 3 · "Model ngày mai" và "chép trong 6 tháng"
 
-| Lớp (chỉ lớp có) | Model ngày mai: bù model yếu / bền, vì sao | Chép trong 6 tháng: cần gì, hãng model đã bước vào chưa (link), ghép với lớp nào |
+| Lớp (chỉ lớp có) | Model ngày mai: bù model yếu / bền, vì sao | Chép trong 6 tháng (chỉ lớp bền) |
 |---|---|---|
-| … | … | … |
-| … | … | … |
-| … | … | … |
+| Model chấm phát âm tự xây | **Bù model yếu, đang co lại.** Giá trị của lớp này có được vì model đa năng từng không chấm được tới từng âm. Khoảng cách đó đang hẹp lại: Microsoft bán sẵn API chấm tới từng âm, có nhịp và ngữ điệu, từ 2/2023 ([Microsoft](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/speech-pronunciation-assessment-is-generally-available/3740894)); nhóm nghiên cứu của Microsoft thấy GPT-4o chấm ở mức câu đã cạnh tranh được với model chuyên dụng, dù ở mức âm vẫn kém hơn ([arXiv 2503.11229](https://arxiv.org/abs/2503.11229)) | n/a. Đã có hãng model làm đúng việc này: Google Translate ra luyện phát âm bằng AI, chỉ ra phần nào của từ cần sửa (4/2026, Android, Mỹ và Ấn Độ) ([Engadget](https://www.engadget.com/ai/google-translate-uses-ai-to-help-you-practice-pronunciation-160000542.html)) |
+| Hội thoại nhập vai bằng LLM và prompt | **Bù model yếu.** ChatGPT voice đã nói chuyện tự nhiên và miễn phí ([OpenAI 2023](https://openai.com/index/chatgpt-can-now-see-hear-and-speak), [GPT-4o 2024](https://openai.com/index/hello-gpt-4o/)). ELSA lại đi thuê chính các LLM này | n/a |
+| Lộ trình cá nhân hoá, game, avatar | **Bù model yếu.** Xếp bài theo trình độ và mục tiêu là việc LLM làm được khi có lịch sử học. Lớp này chỉ còn giá trị nhờ phần dữ liệu tiến độ bên dưới | n/a |
+| API chấm phát âm cho bên khác | **Bù model yếu.** Đối tác giáo dục có thể thuê API của Microsoft thay thế: Pearson đã dùng Azure cho Longman English Plus ([Microsoft](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/speech-pronunciation-assessment-is-generally-available/3740894)) | n/a |
+| Dữ liệu giọng accent không bản xứ có chấm lỗi | **Bền, nhưng chưa kiểm chứng được.** Model đa năng học từ giọng *đúng*, còn dữ liệu giọng *sai* có gắn nhãn lỗi theo từng âm thì hiếm. Bộ dữ liệu công khai mà nghiên cứu GPT-4o dùng (Speechocean762) chỉ có vài nghìn câu ([arXiv](https://arxiv.org/abs/2503.11229)). Quy mô kho của ELSA không công bố *(giả định)* | **Cần:** hàng triệu người học không bản xứ ghi âm nhiều năm, có nhãn lỗi. **Hãng model:** Google có lượng người dùng Translate đủ để thu dữ liệu tương tự sau khi ra tính năng 4/2026 *(giả định)*. **Ghép:** dữ liệu này nuôi model chấm phát âm. Nhưng lớp model ở trên đang co lại, nên lợi thế dữ liệu cũng co theo |
+| Đánh giá chất lượng theo chuẩn IELTS/CEFR, có IDP | **Bền.** Người học IELTS cần biết điểm ELSA gần điểm thi thật đến đâu. Model ngày mai có chấm giỏi thì vẫn không có tên đơn vị đồng sở hữu IELTS đứng sau | **Cần:** quan hệ với tổ chức thi và dữ liệu đối chiếu điểm thật. **Hãng model:** chưa thấy hãng nào hợp tác với IELTS cho mục đích này. **Ghép:** với kênh B2B, vì trung tâm luyện IELTS chọn ELSA phần vì chuẩn điểm này *(giả định)* |
+| Kênh B2B: trung tâm, trường, doanh nghiệp | **Bền.** Hợp đồng với trung tâm, giáo trình đã gắn ELSA, giáo viên quen theo dõi trên ELSA: những thứ này không đến từ model | **Cần:** đội bán hàng, quan hệ với từng trung tâm, thời gian triển khai, nhiều hơn 6 tháng ở mỗi thị trường. **Hãng model:** Microsoft đang bán công cụ chấm phát âm cho chính các nhà làm giáo dục (Pearson), tức là trang bị cho đối thủ B2B của ELSA. **Ghép:** với chuẩn IELTS và với dữ liệu tiến độ học viên |
 
 ### Bậc 4 · Kết luận
 
-**Độ dày:** mỏng / vừa / dày
+**Độ dày: vừa.**
 
-> Lớp bọc của [sản phẩm] [mỏng / vừa / dày], vì [lý do]. Kết luận này sai nếu [điều gì xảy ra].
+Hai lớp tạo ra lực Kéo của ELSA (model chấm phát âm và hội thoại) đều là "bù model yếu", và đã có hãng model bước vào đúng mảng này (Google Translate 4/2026). Phần bền nằm ở **kênh B2B, chuẩn IELTS và dữ liệu accent**. Ba lớp này ghép với nhau trong mảng luyện thi ở trường và trung tâm, nhưng không ghép với lõi kéo người học tự trả tiền. Một người học tự trả tiền có thể bỏ ELSA mà không mất gì nhiều.
+
+> Lớp bọc của ELSA Speak **vừa**, vì lõi tạo ra giá trị cho người học (chấm phát âm, hội thoại) đang bị model nền và API có sẵn đuổi kịp, còn các lớp bền (kênh B2B, chuẩn IELTS cùng IDP, dữ liệu giọng accent) chỉ giữ chặt được khách trường và trung tâm. Kết luận này sai nếu, sau khi Google hay OpenAI mở luyện phát âm tiếng Anh rộng rãi ở Việt Nam, người học tự trả tiền vẫn ở lại vì ELSA chấm giọng Việt chính xác hơn rõ rệt (khi đó lớp bọc dày hơn mình nghĩ), hoặc nếu các trung tâm đối tác chuyển sang API của Microsoft hay Google (khi đó lớp bọc mỏng hơn).
 
 ## §4 Dự đoán (6–12 tháng tới)
 
@@ -81,3 +89,4 @@
 | Chọn sản phẩm và câu hỏi muốn đào | AI gợi ý 3 sản phẩm (Cursor, ELSA Speak, Perplexity); Huy chọn ELSA Speak và tự đặt câu hỏi | n/a |
 | §1: tìm nguồn trên web, đề xuất 7 mốc, viết bảng 5 mốc (bối cảnh, vì sao lớn) | AI (Claude Code, có tìm web) | ⏳ Huy mở lại từng link, kiểm ngày và nội dung từng mốc |
 | §2: chọn nhóm người dùng, viết JTBD, bốn lực, lực mạnh nhất, kèm review thật (G2, Capterra, Trustpilot) | AI viết theo yêu cầu của Huy | ⏳ Huy kiểm lại các trích dẫn review; bổ sung review 1–2 sao tiếng Việt và trải nghiệm dùng thử |
+| §3: tìm bằng chứng (ELSA Efficacy, Azure Pronunciation Assessment, Google Translate 4/2026, arXiv GPT-4o), bóc 8 lớp, gắn nhãn, viết kết luận "vừa" và câu "sai nếu" | AI viết theo yêu cầu của Huy | ⏳ Huy mở lại các link; tự hỏi lại câu "model ngày mai" cho từng lớp và quyết định có giữ nhãn không; soát chéo nhãn với bạn cùng bàn |
